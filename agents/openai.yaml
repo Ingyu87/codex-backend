@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Backend"
+  short_description: "Build applications that use Codex CLI as a backend."
+  default_prompt: "Use Codex CLI as a backend for a non-interactive application."
